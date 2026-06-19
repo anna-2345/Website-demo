@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Nova Crest University SMS</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',sans-serif;background:#0a0a0a;color:#fff;display:flex;align-items:center;justify-content:center;min-height:100vh}
+  .card{background:#1a1a1a;border:1px solid rgba(255,107,53,.3);border-radius:16px;padding:48px;text-align:center;max-width:480px;width:90%}
+  svg{margin-bottom:20px}
+  h1{font-size:26px;font-weight:800;margin-bottom:6px}
+  h1 span{color:#FF6B35}
+  p{color:#888;font-size:14px;margin-bottom:32px}
+  .btn{display:inline-block;background:#FF6B35;color:#fff;padding:14px 40px;border-radius:8px;font-size:16px;font-weight:700;text-decoration:none;transition:all .3s;margin:6px}
+  .btn:hover{background:#e55a25;transform:translateY(-2px)}
+  .btn-outline{background:transparent;border:2px solid rgba(255,255,255,.2);color:#ccc}
+  .btn-outline:hover{border-color:#FF6B35;color:#FF6B35}
+  .status{margin-top:24px;font-size:13px;color:#555}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#FF6B35;margin-right:6px;animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+</style>
+</head>
+<body>
+<div class="card">
+  <!-- NCU Logo -->
+  <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="72" height="72" rx="18" fill="#FF6B35"/>
+    <path d="M14 54V18L28 40V18H36V54H22L14 32V54Z" fill="white"/>
+    <path d="M40 18H58C58 18 62 18 62 25C62 32 54 32 54 32C54 32 62 32 62 41C62 50 58 54 50 54H40V18ZM47 30H50C52.5 30 54 28.5 54 26C54 23.5 52.5 22 50 22H47V30ZM47 50H50C53.5 50 54 47.5 54 44C54 40.5 52.5 38 49 38H47V50Z" fill="white"/>
+  </svg>
+
+  <h1>Nova Crest <span>University</span></h1>
+  <p>School Management System<br><em>Excellence Through Innovation</em></p>
+
+  <a href="http://localhost:8000/sms/login" class="btn" id="openBtn">
+    🚀 Open SMS Portal
+  </a>
+  <br>
+  <a href="http://localhost:8000/sms/dashboard" class="btn btn-outline">
+    📊 Go to Dashboard
+  </a>
+
+  <div class="status">
+    <span class="dot"></span>
+    <span id="statusText">Checking server...</span>
+  </div>
+</div>
+
+<script>
+// Check if server is running
+fetch('http://localhost:8000/sms/login', {mode:'no-cors'})
+  .then(() => {
+    document.getElementById('statusText').textContent = 'Server is running at localhost:8000';
+    document.getElementById('statusText').style.color = '#00c896';
+    // Auto-redirect after 1.5s
+    setTimeout(() => { window.location.href = 'http://localhost:8000/sms/login'; }, 1500);
+  })
+  .catch(() => {
+    document.getElementById('statusText').textContent = 'Server offline — run launch_sms.bat first';
+    document.getElementById('statusText').style.color = '#e74c3c';
+  });
+</script>
+</body>
+</html>

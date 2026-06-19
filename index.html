@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>WILDPORTRAIT | Discover the World's Wonders</title>
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+            <span class="logo-wild">WILD</span><span class="logo-portrait">PORTRAIT</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+            <li><a href="tours.html" class="nav-link">Tours</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="wildlife.html" class="nav-link">Wildlife</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <!-- Theme Switcher -->
+            <div class="theme-switcher" title="Switch Theme">
+                <button class="theme-btn active" data-theme="safari"  title="Safari Gold"></button>
+                <button class="theme-btn"        data-theme="midnight" title="Midnight Dark"></button>
+                <button class="theme-btn"        data-theme="ocean"    title="Ocean Blue"></button>
+                <button class="theme-btn"        data-theme="sunset"   title="Sunset Red"></button>
+            </div>
+            <a href="tours.html" class="btn-book" id="btnBookNow">Book Now</a>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-video-wrapper">
+        <!-- 
+            Wildlife background videos from Pixabay (free, no attribution required).
+            Multiple sources listed — browser plays the first one it can load.
+            poster= shows instantly while video loads.
+        -->
+        <video 
+            class="hero-video-bg" 
+            autoplay 
+            muted 
+            loop 
+            playsinline
+            poster="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1600&q=80">
+            <!-- Lioness 4K — Pixabay #88023 by NickyPe -->
+            <source src="https://cdn.pixabay.com/video/2021/09/10/88023-602074665_large.mp4" type="video/mp4">
+            <!-- Zebras running 4K — Pixabay #70859 by mds524680 -->
+            <source src="https://cdn.pixabay.com/video/2021/04/12/70859-536317053_large.mp4" type="video/mp4">
+            <!-- Elephants herd — Pixabay #126215 by gavinllo -->
+            <source src="https://cdn.pixabay.com/video/2022/07/31/126215-735676475_large.mp4" type="video/mp4">
+        </video>
+        <!-- Fallback background image shown if all videos fail -->
+        <div class="hero-video-fallback" id="heroFallback"></div>
+        <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+        <p class="hero-tagline">Explore. Discover. Experience.</p>
+        <h1 class="hero-title">Where Nature Tells<br><span>Its Greatest Stories</span></h1>
+        <p class="hero-subtitle">Embark on extraordinary journeys through Africa's most breathtaking landscapes, wildlife sanctuaries, and hidden paradises.</p>
+        <div class="hero-buttons">
+            <a href="destinations.html" class="btn-primary">
+                <i class="fas fa-compass"></i> Explore Destinations
+            </a>
+            <button class="btn-secondary" id="btnWatchStory">
+                <i class="fas fa-play-circle"></i> Watch Our Story
+            </button>
+        </div>
+        <div class="hero-stats">
+            <div class="stat"><span class="stat-num">150+</span><span class="stat-label">Destinations</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><span class="stat-num">12K+</span><span class="stat-label">Happy Travelers</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction Rate</span></div>
+        </div>
+    </div>
+    <div class="hero-scroll">
+        <span>Scroll Down</span>
+        <div class="scroll-line"></div>
+    </div>
+</section>
+
+<!-- Quick Info Cards -->
+<section class="info-cards-section">
+    <div class="container">
+        <div class="info-cards-grid">
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-binoculars"></i></div>
+                <div class="info-card-body">
+                    <h4>Expert-Led Safaris</h4>
+                    <p>Certified naturalists with 15+ years in the field guiding every journey.</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-leaf"></i></div>
+                <div class="info-card-body">
+                    <h4>Eco-Certified</h4>
+                    <p>Every tour is designed to protect wildlife and support local communities.</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-shield-alt"></i></div>
+                <div class="info-card-body">
+                    <h4>Safe & Insured</h4>
+                    <p>Fully insured tours with 24/7 emergency support across all destinations.</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fas fa-headset"></i></div>
+                <div class="info-card-body">
+                    <h4>24/7 Support</h4>
+                    <p>Our team is always available before, during, and after your adventure.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Destinations Carousel -->
+<section class="section featured-destinations">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Top Picks</span>
+            <h2 class="section-title">Featured Destinations</h2>
+            <p class="section-subtitle">Handpicked locations that promise unforgettable memories and breathtaking encounters with nature.</p>
+        </div>
+        <!-- Carousel -->
+        <div class="carousel-wrapper" id="destCarousel">
+            <div class="carousel-track" id="destTrack">
+                <div class="carousel-slide dest-card">
+                    <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=800&q=80" alt="Serengeti" loading="lazy">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="dest-country"><i class="fas fa-map-marker-alt"></i> Tanzania</span>
+                            <h3>Serengeti National Park</h3>
+                            <p>Witness the Great Migration — 1.5 million wildebeest crossing the plains.</p>
+                            <a href="destinations.html" class="dest-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <span class="dest-badge">Most Popular</span>
+                </div>
+                <div class="carousel-slide dest-card">
+                    <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800&q=80" alt="Maasai Mara" loading="lazy">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="dest-country"><i class="fas fa-map-marker-alt"></i> Kenya</span>
+                            <h3>Maasai Mara</h3>
+                            <p>Africa's most iconic safari destination with year-round Big Five sightings.</p>
+                            <a href="destinations.html" class="dest-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide dest-card">
+                    <img src="https://images.unsplash.com/photo-1504432842672-1a79f78e4084?w=800&q=80" alt="Victoria Falls" loading="lazy">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="dest-country"><i class="fas fa-map-marker-alt"></i> Zimbabwe</span>
+                            <h3>Victoria Falls</h3>
+                            <p>The world's largest waterfall — a thundering, breathtaking wonder.</p>
+                            <a href="destinations.html" class="dest-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <span class="dest-badge dest-badge-new">New Route</span>
+                </div>
+                <div class="carousel-slide dest-card">
+                    <img src="https://images.unsplash.com/photo-1551009175-8a68da93d5f9?w=800&q=80" alt="Okavango Delta" loading="lazy">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="dest-country"><i class="fas fa-map-marker-alt"></i> Botswana</span>
+                            <h3>Okavango Delta</h3>
+                            <p>A UNESCO World Heritage inland water paradise teeming with wildlife.</p>
+                            <a href="destinations.html" class="dest-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide dest-card">
+                    <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=800&q=80" alt="Kruger Park" loading="lazy">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="dest-country"><i class="fas fa-map-marker-alt"></i> South Africa</span>
+                            <h3>Kruger National Park</h3>
+                            <p>South Africa's flagship reserve — exceptional Big Five game viewing.</p>
+                            <a href="destinations.html" class="dest-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide dest-card">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=80" alt="Bwindi Forest" loading="lazy">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="dest-country"><i class="fas fa-map-marker-alt"></i> Uganda</span>
+                            <h3>Bwindi Forest</h3>
+                            <p>Home to half the world's mountain gorillas — a life-changing encounter.</p>
+                            <a href="destinations.html" class="dest-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn carousel-prev" id="destPrev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn carousel-next" id="destNext"><i class="fas fa-chevron-right"></i></button>
+            <div class="carousel-dots" id="destDots"></div>
+        </div>
+        <div class="section-cta">
+            <a href="destinations.html" class="btn-outline">View All Destinations <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="section why-us">
+    <div class="container">
+        <div class="why-grid">
+            <div class="why-image">
+                <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=700&q=80" alt="Safari Experience">
+                <div class="why-badge-card">
+                    <i class="fas fa-award"></i>
+                    <div>
+                        <strong>Award Winning</strong>
+                        <span>Best Safari Operator 2024</span>
+                    </div>
+                </div>
+            </div>
+            <div class="why-content">
+                <span class="section-tag">Why WILDPORTRAIT</span>
+                <h2 class="section-title">We Craft Journeys That<br>Last a Lifetime</h2>
+                <p>At WILDPORTRAIT, every safari is a masterpiece. We combine expert local knowledge, luxury comfort, and deep respect for nature to create experiences that transform you.</p>
+                <div class="why-features">
+                    <div class="why-feature">
+                        <div class="why-icon"><i class="fas fa-binoculars"></i></div>
+                        <div>
+                            <h4>Expert Guides</h4>
+                            <p>Certified naturalists with 15+ years of field experience.</p>
+                        </div>
+                    </div>
+                    <div class="why-feature">
+                        <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div>
+                            <h4>Safe & Secure</h4>
+                            <p>Fully insured tours with 24/7 emergency support.</p>
+                        </div>
+                    </div>
+                    <div class="why-feature">
+                        <div class="why-icon"><i class="fas fa-leaf"></i></div>
+                        <div>
+                            <h4>Eco-Friendly</h4>
+                            <p>Committed to conservation and sustainable tourism.</p>
+                        </div>
+                    </div>
+                    <div class="why-feature">
+                        <div class="why-icon"><i class="fas fa-star"></i></div>
+                        <div>
+                            <h4>Luxury Experience</h4>
+                            <p>Premium lodges, camps, and personalized service.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="about.html" class="btn-primary">Learn More About Us</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Video -->
+<section class="section video-section">
+    <div class="video-bg">
+        <img src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?w=1600&q=80" alt="Safari Background">
+        <div class="video-overlay"></div>
+    </div>
+    <div class="container video-content">
+        <span class="section-tag light">Watch & Be Inspired</span>
+        <h2 class="section-title light">Experience the Wild<br>Before You Arrive</h2>
+        <div class="video-player">
+            <div class="video-play-card"
+                 data-video="https://www.youtube.com/embed/mZyTs8QNKZY?autoplay=1&rel=0"
+                 style="border-radius:var(--radius-lg);aspect-ratio:16/9;background-image:url('https://img.youtube.com/vi/mZyTs8QNKZY/maxresdefault.jpg')">
+                <div class="play-overlay"><div class="play-btn play-btn-lg"><i class="fas fa-play"></i></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Special Offers Cards -->
+<section class="section special-offers">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Limited Time</span>
+            <h2 class="section-title">Special Offers</h2>
+            <p class="section-subtitle">Exclusive deals on our most popular safari packages — book before they're gone.</p>
+        </div>
+        <div class="offers-grid">
+            <div class="offer-card offer-hot">
+                <div class="offer-badge"><i class="fas fa-fire"></i> Hot Deal</div>
+                <div class="offer-icon"><i class="fas fa-paw"></i></div>
+                <h3>Early Bird Safari</h3>
+                <p>Book 3 months in advance and save 20% on any Big Five safari package.</p>
+                <div class="offer-discount">Save 20%</div>
+                <a href="tours.html" class="btn-primary">Grab This Deal</a>
+            </div>
+            <div class="offer-card offer-family">
+                <div class="offer-badge"><i class="fas fa-users"></i> Family</div>
+                <div class="offer-icon"><i class="fas fa-child"></i></div>
+                <h3>Family Safari Bundle</h3>
+                <p>Kids under 12 travel free on selected 7-day family safari packages.</p>
+                <div class="offer-discount">Kids Free</div>
+                <a href="tours.html" class="btn-primary">View Package</a>
+            </div>
+            <div class="offer-card offer-honeymoon">
+                <div class="offer-badge"><i class="fas fa-heart"></i> Honeymoon</div>
+                <div class="offer-icon"><i class="fas fa-ring"></i></div>
+                <h3>Honeymoon Escape</h3>
+                <p>Complimentary champagne, private game drives, and luxury tent upgrade.</p>
+                <div class="offer-discount">Free Upgrade</div>
+                <a href="tours.html" class="btn-primary">Plan Romance</a>
+            </div>
+            <div class="offer-card offer-group">
+                <div class="offer-badge"><i class="fas fa-star"></i> Group</div>
+                <div class="offer-icon"><i class="fas fa-globe-africa"></i></div>
+                <h3>Group Discount</h3>
+                <p>Travel with 8 or more people and enjoy 15% off the total package price.</p>
+                <div class="offer-discount">Save 15%</div>
+                <a href="contact.html" class="btn-primary">Get a Quote</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Popular Tours Carousel -->
+<section class="section tours-preview">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Our Packages</span>
+            <h2 class="section-title">Popular Tour Packages</h2>
+            <p class="section-subtitle">Choose from our carefully curated safari and adventure packages designed for every type of traveler.</p>
+        </div>
+        <div class="carousel-wrapper" id="toursCarousel">
+            <div class="carousel-track" id="toursTrack">
+                <div class="carousel-slide tour-card">
+                    <div class="tour-img">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=600&q=80" alt="Big Five Safari">
+                        <span class="tour-duration"><i class="fas fa-clock"></i> 7 Days</span>
+                    </div>
+                    <div class="tour-body">
+                        <div class="tour-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(128 reviews)</span>
+                        </div>
+                        <h3>Big Five Safari</h3>
+                        <p>Track lion, leopard, elephant, buffalo & rhino across Kenya's finest reserves.</p>
+                        <div class="tour-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Kenya</span>
+                            <span><i class="fas fa-users"></i> Max 8 people</span>
+                        </div>
+                        <div class="tour-footer">
+                            <div class="tour-price"><span>From</span> KES 318,500 <small>/ person</small></div>
+                            <a href="tours.html" class="btn-tour">View Tour</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide tour-card tour-featured">
+                    <div class="tour-img">
+                        <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?w=600&q=80" alt="Great Migration">
+                        <span class="tour-duration"><i class="fas fa-clock"></i> 10 Days</span>
+                        <span class="tour-hot">🔥 Hot Deal</span>
+                    </div>
+                    <div class="tour-body">
+                        <div class="tour-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(256 reviews)</span>
+                        </div>
+                        <h3>Great Migration Experience</h3>
+                        <p>Witness one of nature's greatest spectacles — the annual wildebeest migration.</p>
+                        <div class="tour-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Tanzania & Kenya</span>
+                            <span><i class="fas fa-users"></i> Max 6 people</span>
+                        </div>
+                        <div class="tour-footer">
+                            <div class="tour-price"><span>From</span> KES 494,000 <small>/ person</small></div>
+                            <a href="tours.html" class="btn-tour">View Tour</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide tour-card">
+                    <div class="tour-img">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&q=80" alt="Gorilla Trekking">
+                        <span class="tour-duration"><i class="fas fa-clock"></i> 5 Days</span>
+                    </div>
+                    <div class="tour-body">
+                        <div class="tour-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(89 reviews)</span>
+                        </div>
+                        <h3>Gorilla Trekking</h3>
+                        <p>Come face-to-face with mountain gorillas in their natural rainforest habitat.</p>
+                        <div class="tour-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Uganda</span>
+                            <span><i class="fas fa-users"></i> Max 4 people</span>
+                        </div>
+                        <div class="tour-footer">
+                            <div class="tour-price"><span>From</span> KES 253,500 <small>/ person</small></div>
+                            <a href="tours.html" class="btn-tour">View Tour</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide tour-card">
+                    <div class="tour-img">
+                        <img src="https://images.unsplash.com/photo-1551009175-8a68da93d5f9?w=600&q=80" alt="Okavango Luxury">
+                        <span class="tour-duration"><i class="fas fa-clock"></i> 8 Days</span>
+                    </div>
+                    <div class="tour-body">
+                        <div class="tour-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(74 reviews)</span>
+                        </div>
+                        <h3>Okavango Luxury Safari</h3>
+                        <p>Private island camps, mokoro canoe safaris, and exclusive game drives.</p>
+                        <div class="tour-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Botswana</span>
+                            <span><i class="fas fa-users"></i> Max 4 people</span>
+                        </div>
+                        <div class="tour-footer">
+                            <div class="tour-price"><span>From</span> KES 676,000 <small>/ person</small></div>
+                            <a href="tours.html" class="btn-tour">View Tour</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide tour-card">
+                    <div class="tour-img">
+                        <img src="https://images.unsplash.com/photo-1504432842672-1a79f78e4084?w=600&q=80" alt="Victoria Falls">
+                        <span class="tour-duration"><i class="fas fa-clock"></i> 4 Days</span>
+                    </div>
+                    <div class="tour-body">
+                        <div class="tour-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(103 reviews)</span>
+                        </div>
+                        <h3>Victoria Falls Adventure</h3>
+                        <p>Bungee jump, white water raft, and cruise the Zambezi at sunset.</p>
+                        <div class="tour-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Zimbabwe</span>
+                            <span><i class="fas fa-users"></i> Max 10 people</span>
+                        </div>
+                        <div class="tour-footer">
+                            <div class="tour-price"><span>From</span> KES 208,000 <small>/ person</small></div>
+                            <a href="tours.html" class="btn-tour">View Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn carousel-prev" id="toursPrev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn carousel-next" id="toursNext"><i class="fas fa-chevron-right"></i></button>
+            <div class="carousel-dots" id="toursDots"></div>
+        </div>
+        <div class="section-cta">
+            <a href="tours.html" class="btn-outline">View All Packages <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Carousel -->
+<section class="section testimonials">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Traveler Stories</span>
+            <h2 class="section-title">What Our Guests Say</h2>
+        </div>
+        <div class="carousel-wrapper testimonials-carousel" id="testiCarousel">
+            <div class="carousel-track" id="testiTrack">
+                <div class="carousel-slide testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"WILDPORTRAIT gave us the most incredible safari experience. Seeing lions at sunrise in the Mara was something I'll never forget. Absolutely world-class service!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah M.">
+                        <div><strong>Sarah Mitchell</strong><span>New York, USA</span></div>
+                    </div>
+                </div>
+                <div class="carousel-slide testimonial-card testimonial-featured">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"From the moment we landed to the final farewell, every detail was perfect. Our guide James was phenomenal — his knowledge of wildlife is extraordinary. We're already planning our return!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="David K.">
+                        <div><strong>David & Emma Kowalski</strong><span>London, UK</span></div>
+                    </div>
+                </div>
+                <div class="carousel-slide testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The gorilla trekking in Uganda was life-changing. WILDPORTRAIT's team made it safe, educational, and deeply moving. Highly recommend to anyone seeking authentic wildlife encounters."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Yuki T.">
+                        <div><strong>Yuki Tanaka</strong><span>Tokyo, Japan</span></div>
+                    </div>
+                </div>
+                <div class="carousel-slide testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The Okavango Delta experience was pure magic. Gliding through the waterways by mokoro at dawn, surrounded by elephants and hippos — nothing compares to this."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Carlos R.">
+                        <div><strong>Carlos Reyes</strong><span>Madrid, Spain</span></div>
+                    </div>
+                </div>
+                <div class="carousel-slide testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"We brought our three children on the family safari and it was the best decision we ever made. The guides were incredible with the kids. A truly transformative family experience."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/29.jpg" alt="Priya S.">
+                        <div><strong>Priya Sharma</strong><span>Mumbai, India</span></div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn carousel-prev" id="testiPrev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn carousel-next" id="testiNext"><i class="fas fa-chevron-right"></i></button>
+            <div class="carousel-dots" id="testiDots"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+    <div class="container">
+        <div class="newsletter-content">
+            <div class="newsletter-text">
+                <h3>Get Inspired. Stay Updated.</h3>
+                <p>Subscribe for exclusive travel deals, wildlife stories, and destination guides.</p>
+            </div>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo footer-logo">
+                    <span class="logo-wild">WILD</span><span class="logo-portrait">PORTRAIT</span>
+                </a>
+                <p>Crafting extraordinary wildlife and nature experiences across Africa and beyond. Your adventure begins here.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="tours.html">Tour Packages</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="wildlife.html">Wildlife Guide</a></li>
+                    <li><a href="blog.html">Travel Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Top Destinations</h4>
+                <ul>
+                    <li><a href="destinations.html">Serengeti, Tanzania</a></li>
+                    <li><a href="destinations.html">Maasai Mara, Kenya</a></li>
+                    <li><a href="destinations.html">Victoria Falls, Zimbabwe</a></li>
+                    <li><a href="destinations.html">Okavango Delta, Botswana</a></li>
+                    <li><a href="destinations.html">Bwindi Forest, Uganda</a></li>
+                    <li><a href="destinations.html">Kruger Park, South Africa</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya | Cape Town, SA</li>
+                    <li><i class="fas fa-phone"></i> +254 700 123 456</li>
+                    <li><i class="fas fa-envelope"></i> info@wildportrait.com</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sat: 8AM – 6PM EAT</li>
+                </ul>
+                <div class="footer-certifications">
+                    <span><i class="fas fa-certificate"></i> IATA Certified</span>
+                    <span><i class="fas fa-leaf"></i> Eco Certified</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 WILDPORTRAIT Tourism. All rights reserved. | Built with <i class="fas fa-heart"></i> for nature lovers.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Video Modal -->
+<div class="video-modal-overlay" id="videoModal">
+    <div class="video-modal-content">
+        <button class="video-modal-close" id="videoModalClose"><i class="fas fa-times"></i></button>
+        <iframe id="videoModalFrame" src="" title="WILDPORTRAIT Story"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+    </div>
+</div>
+
+
+
+<script src="js/app.js"></script>
+</body>
+</html>
+
